@@ -2,6 +2,10 @@ groovy
 pipeline {
     agent any
 
+    tools {
+        maven 'Maven-3'
+    }
+
     stages {
         stage('Checkout') {
             steps {
@@ -20,3 +24,4 @@ pipeline {
             junit '**/target/surefire-reports/*.xml'
         }
     }
+}
