@@ -9,7 +9,7 @@ import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.notNullValue;
 
-// test trigger
+// auto trigger test
 public class UserChainApiTest {
 
     private int createdPostId;
